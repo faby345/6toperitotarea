@@ -1,0 +1,85 @@
+body{
+    background: url("../imagenes/fondo1.jpg");
+       background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+a{
+    font-size: 35px;
+    text-decoration: none;
+    margin: 35px;
+    background: pink;
+    padding: 20px;
+    display:  inline-block;
+    color: black;
+    box-shadow: 5px 5px 5px 5px hotpink;
+
+    
+}
+a:hover{
+    box-shadow: 4px 4px 4px 4px lawngreen;
+    background: gold;
+    color: orchid;
+}
+a.active{
+    box-shadow: none;
+    background: darkred;
+    color: fuchsia;
+    
+}
+div{
+
+    width: 75%;
+    background: yellow;
+    height: 85px;
+    margin: 25px;
+    padding: 25px;
+    border: 5px solid red;
+
+
+}
+
+
+h1{ 
+
+    background:url("../imagenes/def.jpg") ;
+    Color:blue;
+    Text-align: center;
+    Font-size: 45px;
+    Font-family: 'arial';
+}
+
+h2{
+
+    Color:  purple;
+    Text-align: left;
+    Font-size:35px ;
+    Font-family: 'arial';
+}
+
+
+h3{
+
+
+    Color: red;
+    Text-align: left;
+    Font-size: 25px;
+    Font-family: 'arial'; 
+}
+
+p{
+    color: black;
+    text-align: justify;
+    font-size: 18px;
+    font-family: 'arial';
+}
+
+img{
+
+    width: 350px;
+    height: 250px;
+    margin: 25px;
+    align-items: center;
+    border-radius: 50px;
+    border: 15px groove blue ;
+}
